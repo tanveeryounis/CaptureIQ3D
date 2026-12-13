@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-12-11T04:54:54.872250+00:00",
+  "application_version": "0.1.0",
+  "browser": "msedge.exe",
+  "dataset": "demo_project",
+  "screenshots": [
+    {
+      "file": "01-dashboard.png",
+      "state": "empty dashboard"
+    },
+    {
+      "file": "02-project-imported.png",
+      "state": "project imported and selected"
+    },
+    {
+      "file": "03-analysis-progress.png",
+      "state": "analysis running",
+      "progress_percent": "43%",
+      "progress_message": "Feature extraction 4/8"
+    },
+    {
+      "file": "04-results.png",
+      "state": "results with selected subset and export actions",
+      "status_message": "Analysis complete: 8 images, 28 valid pairs, 6 selected (3.9s)"
+    }
+  ],
+  "export_downloads": [
+    {
+      "format": "csv",
+      "filename": "job_bd531ed2_results.csv",
+      "bytes": 4410
+    },
+    {
+      "format": "json",
+      "filename": "job_bd531ed2_results.json",
+      "bytes": 10668
+    },
+    {
+      "format": "html",
+      "filename": "job_bd531ed2_report.html",
+      "bytes": 36573
+    },
+    {
+      "format": "pdf",
+      "filename": "job_bd531ed2_report.pdf",
+      "bytes": 34560
+    }
+  ],
+  "viewport": {
+    "width": 1400,
+    "height": 1000
+  },
+  "notes": [
+    "Screenshots show the live application with the bundled demo dataset.",
+    "The demo dataset is synthetic/derived and has no real camera poses."
+  ]
+}

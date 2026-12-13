@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "CaptureIQ3D"
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - family-names: "CaptureIQ3D Contributors"
+identifiers:
+  - type: url
+    value: "https://github.com/tanveeryounis/CaptureIQ3D"
+    description: "Public project repository"
+repository-code: "https://github.com/tanveeryounis/CaptureIQ3D"
+abstract: >-
+  A local, CPU-only preflight tool for 3D reconstruction image sets:
+  image quality analysis, feature matching with RANSAC geometric
+  verification, coverage graph construction, and greedy subset
+  selection, exposed through a FastAPI web UI and CLI.
+keywords:
+  - photogrammetry
+  - 3d-reconstruction
+  - preflight
+  - image-selection
+  - coverage
+license: MIT
+version: 0.1.0
+date-released: "2026-12-13"

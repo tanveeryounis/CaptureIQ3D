@@ -1,0 +1,25 @@
+# CaptureIQ3D — Runtime dependencies
+# Python 3.11+ | CPU-only | Windows-first
+#
+# Exact versions used for the v1.0.0 verification run are recorded in
+# requirements-lock.txt.  These ranges keep the application installable
+# while avoiding untested major-version jumps.
+
+# Computer vision
+opencv-python-headless>=4.8,<6      # SIFT/ORB detection, descriptor matching, RANSAC
+Pillow>=10,<14                       # Image loading, EXIF metadata
+
+# Numerical / graph
+numpy>=1.24,<3                       # Descriptor arrays
+networkx>=3,<4                       # Coverage graph and components
+
+# Visualisation
+matplotlib>=3.7,<4                   # Report charts (Agg backend, no GUI required)
+
+# Reporting
+reportlab>=4,<6                      # PDF report generation
+
+# Local web application
+fastapi>=0.100,<1
+uvicorn>=0.23,<1
+pydantic>=2.5,<3

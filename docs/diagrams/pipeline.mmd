@@ -1,0 +1,16 @@
+flowchart TD
+    S[Scan directory<br/>.jpg .jpeg .png] --> Q[Quality analysis]
+    Q --> F[Feature extraction<br/>SIFT/ORB]
+    F --> P[Pair matching<br/>ratio test + RANSAC]
+    P --> V{Valid pair?<br/>inliers >= min_inliers}
+    V -- No --> P
+    V -- Yes --> G[Coverage graph<br/>nodes = images, edges = verified pairs]
+    G --> A[Articulation points / components]
+    A --> Sel[Greedy coverage selection<br/>maximise new edge coverage]
+    Sel --> R[Persist results<br/>to SQLite]
+    R --> X[Export CSV/JSON/HTML/PDF]
+    classDef step fill:#2c5f8a,stroke:#3a7ca5,color:#fff
+    classDef decision fill:#5a3a8a,stroke:#8a6aff,color:#fff
+    class V decision
+    class S,Q,F,P,G,A,Sel,R step
+    class X step

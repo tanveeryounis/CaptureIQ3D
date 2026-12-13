@@ -1,0 +1,88 @@
+{
+  "generator": "scripts/generate_demo.py",
+  "generated_at": "2026-12-11T04:37:26.826825+00:00",
+  "scene": "portrait",
+  "seed": 7,
+  "image_count": 6,
+  "image_size": {
+    "width": 640,
+    "height": 480
+  },
+  "views": [
+    {
+      "view": 0,
+      "file": "portrait_00.png",
+      "rotation_deg": 0.6255,
+      "scale": 1.0366,
+      "translation_px": [
+        17.64,
+        -13.19
+      ],
+      "gain": 0.984,
+      "sha256": "1fccfcf5bb2a351424c862644a31b820938eed91ebab9df4526d046de165dc3e"
+    },
+    {
+      "view": 1,
+      "file": "portrait_01.png",
+      "rotation_deg": 1.8678,
+      "scale": 0.9207,
+      "translation_px": [
+        20.56,
+        14.26
+      ],
+      "gain": 0.9974,
+      "sha256": "2c9750480fbf8bba25595911f08b29a5659cce50cfb2a0b1f5f47d2a8d49d2bd"
+    },
+    {
+      "view": 2,
+      "file": "portrait_02.png",
+      "rotation_deg": -0.9848,
+      "scale": 0.9562,
+      "translation_px": [
+        -15.69,
+        -2.64
+      ],
+      "gain": 1.0004,
+      "sha256": "3be315b704eba39f793e8f636f4dedc6b949ea36ab48552c13bf003ef7b836fd"
+    },
+    {
+      "view": 3,
+      "file": "portrait_03.png",
+      "rotation_deg": 0.2675,
+      "scale": 1.0494,
+      "translation_px": [
+        18.73,
+        5.86
+      ],
+      "gain": 1.0391,
+      "sha256": "e52e5e68695e9aaa9abb736a5dbf70a269c73f3c4d8c54d7fd9357f92d616092"
+    },
+    {
+      "view": 4,
+      "file": "portrait_04.png",
+      "rotation_deg": -1.4235,
+      "scale": 0.9408,
+      "translation_px": [
+        7.2,
+        -21.89
+      ],
+      "gain": 0.9629,
+      "sha256": "353aa241f4ef7039be8d87c5f30e6d996935e609b63152e2a5ec615833df64b0"
+    },
+    {
+      "view": 5,
+      "file": "portrait_05.png",
+      "rotation_deg": 0.0744,
+      "scale": 0.9806,
+      "translation_px": [
+        26.7,
+        6.2
+      ],
+      "gain": 1.0011,
+      "sha256": "a3c4273f389659c8a43b15f5c4c6a9705b5dec6f43da8c9262cec86dd5286cb5"
+    }
+  ],
+  "provenance": "Derived views of 'grace_hopper.jpg', a public-domain U.S. Navy photograph distributed with matplotlib sample data. Views were created by rotation, scaling, translation and gain changes; they are NOT an actual camera capture and carry no real camera poses.",
+  "license": "Source photograph: U.S. Navy, public domain. Redistributed here as derived synthetic views; see THIRD_PARTY_NOTICES.md.",
+  "warning": "Derived/synthetic views have no real camera poses or ground-truth geometry."
+}

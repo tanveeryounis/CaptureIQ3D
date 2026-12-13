@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "captureiq3d"
+dynamic = ["version"]
+description = "Local, CPU-only preflight quality analysis and subset selection for 3D reconstruction"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "CaptureIQ3D Contributors" }]
+keywords = ["photogrammetry", "3d-reconstruction", "sift", "image-selection", "coverage", "preflight"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Intended Audience :: Science/Research",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+    "numpy>=1.24,<3",
+    "opencv-python-headless>=4.8,<6",
+    "Pillow>=10,<14",
+    "networkx>=3,<4",
+    "matplotlib>=3.7,<4",
+    "reportlab>=4,<6",
+    "fastapi>=0.100,<1",
+    "uvicorn>=0.23,<1",
+    "pydantic>=2.5,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10",
+    "httpx>=0.27,<1",
+]
+
+[project.scripts]
+captureiq = "captureiq.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/tanveeryounis/CaptureIQ3D"
+Documentation = "https://github.com/tanveeryounis/CaptureIQ3D/blob/main/README.md"
+Issues = "https://github.com/tanveeryounis/CaptureIQ3D/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.dynamic]
+version = { attr = "captureiq.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+captureiq = [
+    "frontend/web/*.html",
+    "frontend/web/static/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

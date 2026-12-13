@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Conda / virtualenv
+.conda/
+.venv/
+venv/
+
+# Feature cache (generated during runtime)
+data/features/
+data/cache/
+
+# Synthetic demo data placeholder
+data/synthetic_demo/*.png
+data/synthetic_demo/*.jpg
+data/synthetic_demo/*.exr
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project state files (generated)
+reports/
+output/
+results/
+
+# Compiled PDFs from test runs
+*_report.pdf
+*.out
+
+# Debug / diagnostic scripts and outputs
+_debug*.py
+_diag*.py
+_dump*.py
+_verify*.py
+_test_diagnostic.py
+_test_server.py
+_test_startup.py
+diagnose_*.py
+diagnostic.py
+diag_*.py
+debug_dup.py
+valid_idx.py
+test_import.py
+smoke_test.py
+index_trace.py
+
+# Diagnostic trace output
+index_trace.txt
+valid_idx.txt
+*_output.txt
+test_output*.txt
+m5_run*.txt
+m5_full_results.txt
+test_results*.txt
+tests_test_output.txt
+
+# Conda / virtualenv (continued)
+analysis.db
+
+# Automated build controller outputs
+.autonomous/
+_captureiq_controller/
+
+# Legacy autonomous build directory (superseded by root scripts)
+CaptureIQ3D_Autonomous_Build/
+docs/qa-screenshots/
+docs/qa-screenshots-final/
+real_dataset/nantah-memorial-P42/images/
+
+# pytest cache
+.pytest_cache/
+
+# PowerShell scripts (legacy versions)
+Run-CaptureIQ-Autonomous.ps1
+Run-CaptureIQ-Autonomous-v2.ps1
+
+# PowerShell backup files
+*.bak
+
+# Temporary / scratch Python files
+*_scratch.py
+*_tmp.py
+
+# Coverage artifacts
+htmlcov/
+.coverage
+.coverage.*
+
+# Internal development records (kept only on the local archive branch)
+QA/
+AGENTS.md
+PROJECT_STATE.md
+DECISIONS.md
+HANDOFF.md
+BUG_TRACKER.md
+TEST_RESULTS.md
+AUTONOMOUS_BUILD.md
+.autonomous/
+CaptureIQ3D_Autonomous_Build/

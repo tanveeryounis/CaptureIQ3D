@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Install CaptureIQ3D
+        run: python -m pip install -e .
+
+      - name: Run test suite
+        run: python -m pytest tests -q
+
+      - name: Verify CLI
+        run: python -m captureiq --version
+
+      - name: Build package
+        run: python -m pip wheel --no-deps --no-build-isolation -w dist .

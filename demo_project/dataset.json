@@ -1,0 +1,96 @@
+{
+  "generator": "scripts/generate_demo.py",
+  "generated_at": "2026-12-11T04:37:17.812774+00:00",
+  "scene": "synthetic",
+  "seed": 42,
+  "image_count": 8,
+  "image_size": {
+    "width": 640,
+    "height": 480
+  },
+  "views": [
+    {
+      "view": 0,
+      "file": "view_00.png",
+      "offset_px": [
+        0,
+        0
+      ],
+      "exposure_drift": -2,
+      "sha256": "1d93466c9245d7c8bd8a902ae1e45c2d9555ebfe8781bfa3b340afb0ebb575c3"
+    },
+    {
+      "view": 1,
+      "file": "view_01.png",
+      "offset_px": [
+        80,
+        0
+      ],
+      "exposure_drift": -1,
+      "sha256": "811356c25c9e806a1c2ab6c6194ffc19285240e93f7b84773be24e7e43dc4d70"
+    },
+    {
+      "view": 2,
+      "file": "view_02.png",
+      "offset_px": [
+        160,
+        0
+      ],
+      "exposure_drift": 0,
+      "sha256": "22d7e62a06763f9b560e3f82d5422c796cc2587816298945fbff5cd242ed9f12"
+    },
+    {
+      "view": 3,
+      "file": "view_03.png",
+      "offset_px": [
+        0,
+        80
+      ],
+      "exposure_drift": 1,
+      "sha256": "407ac29612fe04ec6f9cc192ae18c0221abe869b94735cee8393c04023793178"
+    },
+    {
+      "view": 4,
+      "file": "view_04.png",
+      "offset_px": [
+        80,
+        80
+      ],
+      "exposure_drift": 2,
+      "sha256": "3e767e55d002daf49b7d1d1cdb754022b101e353488d9b1bb046f4a445a86455"
+    },
+    {
+      "view": 5,
+      "file": "view_05.png",
+      "offset_px": [
+        160,
+        80
+      ],
+      "exposure_drift": -2,
+      "sha256": "5c50a8d60a559a4d79933949bec09eccc2035b12c3ca23610a512b5be5c13f23"
+    },
+    {
+      "view": 6,
+      "file": "view_06.png",
+      "offset_px": [
+        0,
+        160
+      ],
+      "exposure_drift": -1,
+      "sha256": "c5c2635a47e6672e516854860472ca9c3edf057c8d802600efa3c644ffd13e2c"
+    },
+    {
+      "view": 7,
+      "file": "view_07.png",
+      "offset_px": [
+        80,
+        160
+      ],
+      "exposure_drift": 0,
+      "sha256": "5428c277027e540bedcaf968cc6a1f6e2372516f82007977e761f182893a4986"
+    }
+  ],
+  "provenance": "Deterministic multi-scale value-noise texture generated with NumPy and Pillow. No third-party imagery is included. Offsets simulate overlapping views; they are NOT real camera poses.",
+  "license": "Synthetic data generated for this project \u2014 no restrictions beyond the MIT licence.",
+  "warning": "Derived/synthetic views have no real camera poses or ground-truth geometry."
+}

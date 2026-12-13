@@ -1,0 +1,16 @@
+flowchart LR
+    A[User / browser or CLI] --> B[FastAPI app<br/>create_app]
+    B --> C[Project import]
+    C --> D[AnalysisPipeline<br/>scan - quality - features - matching - graph - selection]
+    D --> E[(SQLite<br/>analysis.db)]
+    B --> F[Results API]
+    F --> G[CSV / JSON / HTML / PDF exports]
+    B --> H[Static web frontend]
+    H --> I[UI screenshots]
+    classDef app fill:#1b3a4b,stroke:#3a7ca5,color:#fff
+    classDef pipe fill:#2c5f8a,stroke:#3a7ca5,color:#fff
+    classDef storage fill:#0d1b2a,stroke:#3a7ca5,color:#fff
+    class B,D,F app
+    class C,D pipe
+    class E storage
+    class G,H,I pipe

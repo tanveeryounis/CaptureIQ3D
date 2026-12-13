@@ -1,0 +1,63 @@
+{
+  "tool": "CaptureIQ3D",
+  "version": "0.1.0",
+  "generated_at": "2026-12-11T04:38:19.794454+00:00",
+  "dataset": "D:\\OpenCode\\PhD_Agent\\Projects\\CaptureIQ3D\\demo_portrait",
+  "environment": {
+    "platform": "Windows-10-10.0.22631-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "cpu_count": 18,
+    "versions": {
+      "python": "3.11.15",
+      "opencv": "5.1.0",
+      "numpy": "2.4.6",
+      "pillow": "13.0.0"
+    }
+  },
+  "config": {
+    "detector": "SIFT",
+    "n_features": 1000,
+    "min_inliers": 8
+  },
+  "measured": {
+    "image_count": 6,
+    "pairs_attempted": 15,
+    "valid_pairs": 15,
+    "selected_count": 5,
+    "elapsed_seconds": 1.304,
+    "peak_traced_memory_mb": 10.23,
+    "stage_seconds": {
+      "Quality analysis": 0.0591,
+      "Feature extraction": 0.4269,
+      "Matching pair": 0.5906,
+      "Building coverage graph": 0.0,
+      "Selecting subset": 0.0,
+      "Saving results": 0.0
+    },
+    "greedy_edge_coverage": 0.6667
+  },
+  "baselines": {
+    "random_same_size": {
+      "mean": 0.6667,
+      "min": 0.6667,
+      "max": 0.6667,
+      "trials": 200
+    },
+    "quality_only_same_size": {
+      "mean": 0.6667,
+      "selected": [
+        "images/portrait_00.png",
+        "images/portrait_01.png",
+        "images/portrait_02.png",
+        "images/portrait_03.png",
+        "images/portrait_05.png"
+      ],
+      "criterion": "top-N by normalised contrast score (ImageQualityAnalyzer.contrast_score)"
+    }
+  },
+  "honesty_notes": [
+    "Coverage is verified feature-match connectivity, not guaranteed reconstruction success.",
+    "Derived/synthetic demo views have no camera poses or ground-truth geometry.",
+    "Random baseline uses a fixed seed; quality baseline uses measured contrast only."
+  ]
+}

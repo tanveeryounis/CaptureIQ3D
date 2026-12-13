@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-12-13T11:06:40.119516+00:00",
+  "application_version": "0.1.0",
+  "browser": "msedge.exe",
+  "dataset": "nantah-memorial-P42",
+  "screenshots": [
+    {
+      "file": "01-dashboard.png",
+      "state": "empty dashboard"
+    },
+    {
+      "file": "02-project-imported.png",
+      "state": "project imported and selected"
+    },
+    {
+      "file": "03-analysis-progress.png",
+      "state": "analysis running",
+      "progress_percent": "8%",
+      "progress_message": "Quality analysis 2/12"
+    },
+    {
+      "file": "04-results.png",
+      "state": "results with selected subset and export actions",
+      "status_message": "Analysis complete: 12 images, 4 valid pairs, 3 selected (24.6s)"
+    }
+  ],
+  "export_downloads": [
+    {
+      "format": "csv",
+      "filename": "job_03c05ff2_results.csv",
+      "bytes": 6870
+    },
+    {
+      "format": "json",
+      "filename": "job_03c05ff2_results.json",
+      "bytes": 18386
+    },
+    {
+      "format": "html",
+      "filename": "job_03c05ff2_report.html",
+      "bytes": 37247
+    },
+    {
+      "format": "pdf",
+      "filename": "job_03c05ff2_report.pdf",
+      "bytes": 36843
+    }
+  ],
+  "viewport": {
+    "width": 1400,
+    "height": 1000
+  },
+  "notes": [
+    "Screenshots show the live application with the bundled demo dataset.",
+    "The demo dataset is synthetic/derived and has no real camera poses."
+  ]
+}

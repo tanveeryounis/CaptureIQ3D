@@ -1,0 +1,12 @@
+flowchart LR
+    T[Test suite<br/>400 passed, 1 skipped] --> B[Benchmarks<br/>greedy vs random vs quality-only]
+    B --> C[Mixed dataset with<br/>high-contrast distractors]
+    C --> D[Measured JSON reports]
+    D --> E[Release archive + manifest + SHA-256]
+    E --> V[verify_release.py]
+    V --> T
+    classDef pass fill:#2c6e49,stroke:#4caf50,color:#fff
+    classDef fail fill:#8a2c2c,stroke:#ff6c6c,color:#fff
+    class T pass
+    class B,D pass
+    class C,E,V fail
