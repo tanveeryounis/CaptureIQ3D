@@ -78,6 +78,11 @@ CaptureIQ3D_Autonomous_Build/
 docs/qa-screenshots/
 docs/qa-screenshots-final/
 real_dataset/nantah-memorial-P42/images/
+scripts/validate_real_dataset.py
+tests/fixtures/fix_fixture_names.py
+tests/fixtures/generate_m3_fixture.py
+tests/fixtures/regen_fixtures.py
+release/CaptureIQ3D-0.1.0-*
 
 # pytest cache
 .pytest_cache/

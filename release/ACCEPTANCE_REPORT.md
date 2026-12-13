@@ -14,6 +14,17 @@ Version: 0.1.0
 | Synthetic workflow | PASS | Generated demo and benchmark datasets |
 | Public repository privacy | PASS | Curated history; no private/internal records |
 
+## Mandatory gates
+
+| Gate | Status | Evidence |
+|---|---|---|
+| Source release archive | PASS | `release/CaptureIQ3D-0.1.0-src.zip` |
+| Manifest | PASS | `release/CaptureIQ3D-0.1.0-manifest.json` |
+| Documentation | PASS | README, architecture, benchmark, validation and license documents |
+| Verified local install/launch | PASS | Python wheel install and loopback CLI launch verified |
+| Actual screenshots | PASS | Four genuine application screenshots in `docs/screenshots/` |
+| Measured benchmarks with limitations | PASS | Three benchmark JSON files and limitation disclosures |
+
 ## Scope limitation
 
 The real-data validation measures feature extraction, matching,
