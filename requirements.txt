@@ -1,7 +1,7 @@
 # CaptureIQ3D — Runtime dependencies
 # Python 3.11+ | CPU-only | Windows-first
 #
-# Exact versions used for the v1.0.0 verification run are recorded in
+# Exact versions used for the 0.1.0 verification run are recorded in
 # requirements-lock.txt.  These ranges keep the application installable
 # while avoiding untested major-version jumps.
 

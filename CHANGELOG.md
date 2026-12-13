@@ -44,7 +44,6 @@ All notable changes to CaptureIQ3D are documented here.
   the lifespan-created connection works from FastAPI's threadpool (the real
   uvicorn server previously failed with "SQLite objects created in a thread
   can only be used in that same thread").
-- The `captureiq/` mirror tree was kept in sync with `src/captureiq/`.
 
 ## [Unreleased]
 

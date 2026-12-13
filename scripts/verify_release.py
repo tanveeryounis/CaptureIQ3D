@@ -53,7 +53,6 @@ REQUIRED_ARCHIVE_FILES = [
     "pyproject.toml",
     "src/captureiq/__init__.py",
     "src/captureiq/core/pipeline.py",
-    "captureiq/__init__.py",
     "docs/ARCHITECTURE.md",
     "docs/BENCHMARK.md",
     "docs/VALIDATION.md",

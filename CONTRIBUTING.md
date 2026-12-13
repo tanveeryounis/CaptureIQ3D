@@ -8,9 +8,6 @@ MIT-licensed project; contributions are accepted under the same license.
 - **Be honest about evidence.** Never fabricate metrics, screenshots,
   citations, poses, or reconstruction claims. Every reported number must
   trace to an actual computation on recorded data.
-- **Keep the mirror in sync.** `src/captureiq/` is authoritative; the
-  top-level `captureiq/` mirror must stay byte-identical (verified by the
-  test suite and by file comparison).
 - **Offline and CPU-only.** No new dependencies may require GPU, network
   access, or non-CPU acceleration unless explicitly agreed.
 - **No publishing.** This project does not publish to any remote service.
@@ -48,7 +45,7 @@ Public release baseline: **416 passed, 1 environment-dependent skip**.
 ## Submitting changes
 
 1. Create a branch or work on the current tree.
-2. Ensure the full test suite passes and the mirror is in sync.
+2. Ensure the full test suite passes.
 3. Update `PROJECT_STATE.md`, `DECISIONS.md`, `TEST_RESULTS.md`, and
    `HANDOFF.md` when a milestone or decision is completed.
 4. Commit with a descriptive message, e.g. `M9: ...`.

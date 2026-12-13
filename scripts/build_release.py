@@ -4,7 +4,7 @@ Usage:
     python scripts\build_release.py [--output release]
 
 The archive is built from an explicit include list (root packaging files,
-src/captureiq, the captureiq/ mirror, tests, release scripts, docs,
+src/captureiq, tests, release scripts, docs,
 benchmark JSONs, demo datasets, and screenshots). Root clutter
 (analysis.db, diagnostic scripts, output logs) is deliberately excluded.
 
@@ -114,10 +114,6 @@ def build_file_list() -> list[str]:
 
     # src tree: all Python files under src/captureiq
     for rel in _walk_source_files(os.path.join(ROOT, "src", "captureiq")):
-        files.add(rel)
-
-    # captureiq mirror: all Python files under captureiq (kept identical)
-    for rel in _walk_source_files(os.path.join(ROOT, "captureiq")):
         files.add(rel)
 
     for rel in TEST_INCLUDES:

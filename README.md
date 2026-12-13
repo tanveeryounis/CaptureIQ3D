@@ -175,8 +175,6 @@ python -m pip install -r requirements-dev.txt
 python -m pytest tests -q
 ```
 
-The authoritative source package is `src/captureiq/`. The top-level
-`captureiq/` mirror is retained for compatibility and must remain synchronized.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution expectations and
 [SECURITY.md](SECURITY.md) for security scope.

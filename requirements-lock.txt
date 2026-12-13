@@ -1,4 +1,4 @@
-# Exact direct dependency versions used for the CaptureIQ3D v1.0.0
+# Exact direct dependency versions used for the CaptureIQ3D 0.1.0
 # verification run on Windows 11, Python 3.11, CPU-only.
 #
 # Install with:

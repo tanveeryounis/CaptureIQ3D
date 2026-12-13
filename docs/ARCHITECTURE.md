@@ -208,7 +208,6 @@ fraction reaches `greedy_coverage_thresh` (default 0.5).
 │   │           readiness_scoring.py, export_manager.py)
 │   ├── report/ (csv_export.py, json_export.py, html_report.py, pdf_export.py)
 │   └── frontend/web/ (index.html, static/styles.css, static/app.js)
-├── captureiq/                # mirror of src/captureiq (kept identical)
 ├── tests/
 ├── scripts/ (generate_demo.py, benchmark_pipeline.py, capture_screenshots.py,
 │            setup_windows.ps1, build_release.py, verify_release.py)
