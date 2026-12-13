@@ -8,8 +8,7 @@ dynamic = ["version"]
 description = "Local, CPU-only preflight quality analysis and subset selection for 3D reconstruction"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
-license-files = ["LICENSE"]
+license = { text = "MIT" }
 authors = [{ name = "CaptureIQ3D Contributors" }]
 keywords = ["photogrammetry", "3d-reconstruction", "sift", "image-selection", "coverage", "preflight"]
 classifiers = [
